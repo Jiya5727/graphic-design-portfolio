@@ -1,7 +1,7 @@
 
 # 🎨 Graphic Design Portfolio
 
-## Hello! I'm [Friend's Full Name]
+## Hello! I'm Jiya Patel.
 
 Welcome to my Graphic Design Portfolio!
 
@@ -31,14 +31,11 @@ Creative social media posts, promotional graphics and marketing creatives.
 ### 2. Poster Designs
 Event posters, promotional posters and advertising designs.
 
-### 3. Photo Editing
-Image manipulation, photo retouching, colour correction and enhancement.
-
-### 4. Branding & Logo Concepts
+### 3. Logo Designs
 Creative logo explorations, colour palettes and brand identity concepts.
 
-### 5. Illustrations & Artwork
-Hand-drawn sketches, character illustrations and painting.
+### 3. Typography Designs
+Font styles, lettering, text arrangements, colour combinations.
 
 ---
 
@@ -65,7 +62,7 @@ Veer Narmad South Gujarat University
 ## 📬 Contact Me
 
 - Email: jiyapatel5727@gmail.com
-- GitHub: jiya5727
+- GitHub: Jiya5727
 
 ---
 
